@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | The Heart of Our Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Jazmina's Story</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="gallery-page">
+
+    <section class="page-heading">
+        <p class="welcome">A COLLECTION OF SPECIAL MOMENTS</p>
+        <h1>Her Memories</h1>
+        <p>Every picture holds a memory. Every memory tells a story.</p>
+    </section>
+
+    <!-- SPECIAL MOMENTS -->
+
+    <section class="gallery-section">
+        <div class="gallery-heading">
+            <p class="welcome">01 — PERSONAL MEMORIES</p>
+            <h2>Her Special Moments</h2>
+            <p>A few beautiful moments from her life.</p>
+        </div>
+
+        <div class="special-gallery">
+
+            <div class="gallery-item">
+                <img src="mum5.jpg" alt="Special memory 1"
+                     onclick="openPhoto(this)">
+                <p>A Beautiful Memory</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="pic4.jpg" alt="Special memory 3"
+                     onclick="openPhoto(this)">
+                <p>A Special Moment</p>
+            </div>
+
+        </div>
+    </section>
+
+   
+<!-- FAMILY PHOTO ALBUM -->
+
+<section class="gallery-section">
+    <div class="gallery-heading">
+        <p class="welcome">02 — FAMILY MEMORIES</p>
+        <h2>Family Album</h2>
+        <p>
+            A collection of moments shared with the people she loves.
+        </p>
+    </div>
+
+    <div class="family-album-grid">
+
+        <div class="album-photo">
+            <img src="pic12.jpg" alt="Family memory 1"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic10.jpg" alt="Family memory 2"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic8.jpg" alt="Family memory 3"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic14.jpg" alt="Family memory 4"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic13.jpg" alt="Family memory 5"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic11.jpg" alt="Family memory 6"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic15.jpg" alt="Family memory 7"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+            <img src="pic16.jpg" alt="Family memory 8"
+                 onclick="openPhoto(this)">
+        </div>
+
+        <div class="album-photo">
+        <img src="pic19.jpg"
+         alt="Family memory 9"
+         onclick="openPhoto(this)">
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- VIDEO MEMORIES -->
+
+    <section class="gallery-section">
+        <div class="gallery-heading">
+            <p class="welcome">03 — MOVING MEMORIES</p>
+            <h2>Video Memories</h2>
+            <p>Special moments captured through videos.</p>
+        </div>
+
+        <div class="video-grid">
+
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="vid1.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                </video>
+                <h3>Video Memory 1</h3>
+                <p>A special moment worth remembering.</p>
+            </div>
+
+            <div class="video-card">
+                <video controls preload="metadata">
+                    <source src="vid2.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                </video>
+                <h3>Video Memory 2</h3>
+                <p>Another beautiful part of her story.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAVOURITE SONG -->
+
+    <section class="gallery-section music-section">
+        <div class="gallery-heading">
+            <p class="welcome">04 — HER FAVOURITE MUSIC</p>
+            <h2>A Song She Loves</h2>
+            <p>A little space for a song that means something to her.</p>
+        </div>
+		
+       <div class="music-card">
+    <div class="music-art">
+        <img src="giphy.gif" alt="Music animation">
+    </div>
+
+            <div class="music-details">
+                <p class="welcome">HER FAVOURITE SONG</p>
+                <h3>ANAK</h3>
+                <p>Freddie Aguilar</p>
+
+                <audio controls>
+                    <source src="Freddie Aguilar — Anak [Official Lyric Video with Chords].mp3" type="audio/mpeg">
+                    Your browser does not support audio playback.
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-quote">
+        <h2>Every Picture Tells a Story</h2>
+        <p>
+            The best memories are not just seen in photographs.
+            They are kept in the hearts of the people who shared them.
+        </p>
+    </section>
+
+</main>
+
+<!-- PHOTO ZOOM VIEWER -->
+
+<div id="photo-viewer" class="photo-viewer"
+     onclick="closePhotoOutside(event)">
+
+    <button class="viewer-close" onclick="closePhoto()"
+            aria-label="Close photo">&times;</button>
+
+    <button class="viewer-arrow viewer-prev"
+            onclick="moveViewerPhoto(-1)"
+            aria-label="Previous photo">&#10094;</button>
+
+    <img id="viewer-image" src="" alt="Enlarged photograph">
+
+    <button class="viewer-arrow viewer-next"
+            onclick="moveViewerPhoto(1)"
+            aria-label="Next photo">&#10095;</button>
+
+    <div class="zoom-controls">
+        <button onclick="zoomPhoto(-0.2)" aria-label="Zoom out">−</button>
+        <button onclick="resetZoom()" aria-label="Reset zoom">Reset</button>
+        <button onclick="zoomPhoto(0.2)" aria-label="Zoom in">+</button>
+    </div>
+
+</div>
+
+<div class="page-navigation">
+    <a href="family.html" class="page-nav-btn">← Back</a>
+    <a href="contact.html" class="page-nav-btn">Contact →</a>
+</div>
+
+<footer>
+    <p>&copy; 2026 Jazmina Jilian Abdullah</p>
+        <p>Designed & Develop by Jessenya Nursyahmyna binti Sazali</p>
+		<p>This website is developed to fulfill the requirements of IMD318</p>
+</footer>
+
+<!-- PHOTO VIEWER -->
+<div id="photo-viewer" class="photo-viewer">
+
+    <button class="viewer-close" onclick="closePhoto()">&times;</button>
+
+    <button class="viewer-arrow viewer-prev"
+            onclick="moveViewerPhoto(-1)">&#10094;</button>
+
+    <img id="viewer-image" src="" alt="Enlarged photograph">
+
+    <button class="viewer-arrow viewer-next"
+            onclick="moveViewerPhoto(1)">&#10095;</button>
+
+    <div class="zoom-controls">
+        <button onclick="zoomPhoto(-0.2)">−</button>
+        <button onclick="resetZoom()">Reset</button>
+        <button onclick="zoomPhoto(0.2)">+</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
